@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Faceless YouTube Automation – Storytelling Niche | ₦50,000 Only</title>
+  <!-- Google Fonts & simple reset -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fefcf5;
+      color: #1a1e2b;
+      line-height: 1.4;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* buttons, badges, utility */
+    .btn-primary {
+      display: inline-block;
+      background: #f5b042;
+      background: linear-gradient(105deg, #f5b042 0%, #ff9f2c 100%);
+      color: #0f1722;
+      font-weight: 800;
+      font-size: 1.4rem;
+      padding: 16px 40px;
+      border-radius: 60px;
+      text-decoration: none;
+      box-shadow: 0 12px 24px -12px rgba(0,0,0,0.25);
+      transition: all 0.2s ease;
+      text-align: center;
+      border: none;
+      letter-spacing: -0.3px;
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.02);
+      background: #ffae3c;
+      box-shadow: 0 18px 28px -12px rgba(0,0,0,0.3);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background: #1a1e2b;
+      color: white;
+      font-weight: 700;
+      padding: 14px 32px;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: 0.2s;
+      border: 1px solid #2e3440;
+    }
+
+    .btn-secondary:hover {
+      background: #2d3345;
+    }
+
+    .badge {
+      background: #1e2a2f;
+      color: #eef4ff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 40px;
+      display: inline-block;
+      letter-spacing: 0.3px;
+    }
+
+    .section {
+      padding: 70px 0;
+      border-bottom: 1px solid #e9e5da;
+    }
+
+    .section:last-child {
+      border-bottom: none;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 28px;
+    }
+
+    h3 {
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .hero {
+      background: radial-gradient(circle at 10% 30%, #fff5e6, #fef6ea);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin-top: 24px;
+    }
+    .feature-list li {
+      margin-bottom: 16px;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 500;
+    }
+
+    .checkmark {
+      font-size: 1.6rem;
+    }
+
+    .price-card {
+      background: white;
+      border-radius: 32px;
+      padding: 48px 32px;
+      box-shadow: 0 25px 40px -12px rgba(0,0,0,0.12);
+      border: 2px solid #ffdd9a;
+      transition: 0.2s;
+      max-width: 550px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .price {
+      font-size: 3.2rem;
+      font-weight: 800;
+      color: #1a1e2b;
+      margin: 20px 0;
+    }
+    .price small {
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    .testimonial {
+      background: #fff7ed;
+      padding: 28px;
+      border-radius: 28px;
+      margin: 20px 0;
+      border-left: 8px solid #f5b042;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.03);
+    }
+    th, td {
+      text-align: left;
+      padding: 18px 20px;
+      border-bottom: 1px solid #efe6d5;
+    }
+    th {
+      background: #fbf5e8;
+      font-weight: 800;
+    }
+
+    .footer {
+      background: #11151f;
+      color: #bfc9e6;
+      padding: 40px 0;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    .countdown {
+      background: #fff0db;
+      display: inline-block;
+      border-radius: 40px;
+      padding: 8px 20px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 780px) {
+      h1 { font-size: 2.3rem; }
+      h2 { font-size: 1.8rem; }
+      .grid-2 { grid-template-columns: 1fr; gap: 32px; }
+      .btn-primary { font-size: 1.2rem; padding: 14px 28px; width: 100%; text-align: center; }
+      .section { padding: 50px 0; }
+      .price-card { padding: 32px 20px; }
+      .price { font-size: 2.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero section" style="padding-top: 40px;">
+  <div class="container">
+    <div class="grid-2">
+      <div>
+        <div class="countdown">🔥 LIMITED OFFER: ONE PRICE · HUGE MARGINS</div>
+        <h1>From Blank Screen to Passive Income:<br> Automate Storytelling YouTube Channels <span style="color:#f5b042;">That Grow While You Sleep</span></h1>
+        <p style="font-size: 1.3rem; margin: 20px 0; font-weight: 500;">No face. No voice. Just powerful stories that monetize.</p>
+        <ul class="feature-list">
+          <li>✅ <strong>Done-for-you Script Templates</strong> (Storytelling Niche – True Crime, History, Love, Creepy)</li>
+          <li>✅ <strong>Daily Demonetization Alerts</strong> – Keep 100% of your ad revenue</li>
+          <li>✅ <strong>Vibrant Community</strong> – 24/7 support from successful faceless creators</li>
+          <li>✅ <strong>Phone + Laptop Friendly</strong> – Start anywhere, edit on the go</li>
+        </ul>
+        <div style="margin: 32px 0;">
+          <a href="#" class="btn-primary">🚀 Get Instant Access – ₦50,000 Only</a>
+          <p style="margin-top: 16px; font-size: 0.85rem;">✅ 30-day money-back guarantee • Lifetime access • Instant download</p>
+        </div>
+      </div>
+      <div style="background: linear-gradient(145deg, #fae9cf, #fff4e6); border-radius: 48px; padding: 32px; text-align: center;">
+        <div style="font-size: 5rem;">🎬📖</div>
+        <h3 style="margin-top: 16px;">Faceless Storytelling OS</h3>
+        <p>Profit margins: <strong>70–90%</strong> · No filming, no inventory</p>
+        <div style="background: #ffffffaa; border-radius: 60px; padding: 12px; margin-top: 20px;">
+          <span>⭐ ⭐ ⭐ ⭐ ⭐ 1,200+ Nigerian storytellers & counting</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Problem Section -->
+<section class="section">
+  <div class="container">
+    <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+      <div class="badge">⚠️ AVOID DEMONETIZATION</div>
+      <h2 style="margin-top: 16px;">Are You Tired Of...</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 32px;">
+        <div style="background: #f8f2e6; padding: 16px 24px; border-radius: 48px;">❌ Showing your face on camera?</div>
+        <div style="background: #f8f2e6; padding: 16px 24px; border-radius: 48px;">❌ Spending 10 hours editing one video?</div>
+        <div style="background: #f8f2e6; padding: 16px 24px; border-radius: 48px;">❌ Getting demonetized for "reused content"?</div>
+        <div style="background: #f8f2e6; padding: 16px 24px; border-radius: 48px;">❌ Watching faceless channels get millions of views… while you earn $0?</div>
+      </div>
+      <p style="margin-top: 40px; font-size: 1.3rem; font-weight: 600;">The storytelling niche changes everything.<br> People <strong>crave mystery, history, true crime, and emotional journeys</strong> — no face needed.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Solution / Product Features -->
+<section class="section" style="background: #fefaf2;">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 48px;">
+      <span class="badge">🎁 THE COMPLETE SYSTEM</span>
+      <h2>Faceless YouTube Automation – Storytelling Edition</h2>
+      <p style="font-size: 1.2rem;">Proven scripts, growth hacks, and demonetization defense</p>
+    </div>
+    <div style="overflow-x: auto;">
+      <table>
+        <thead>
+          <tr><th>📦 What You Get</th><th>Details</th></tr>
+        </thead>
+        <tbody>
+          <tr><td style="font-weight:800;">📜 Script Templates</td><td>50+ proven hooks, plots, endings for true crime, history, love stories & creepy tales. Works on Notion/Google Docs.</td></tr>
+          <tr><td style="font-weight:800;">📈 Channel Growth Strategies</td><td>Exact tagging, thumbnail & title framework to get 100k+ views without paid ads. Phone/laptop friendly.</td></tr>
+          <tr><td style="font-weight:800;">🛡️ Daily Demonetization Tips</td><td>Real-time policy updates + “reused content” fix. Keep your revenue safe.</td></tr>
+          <tr><td style="font-weight:800;">👥 Vibrant Community</td><td>Private WhatsApp & Discord: daily Q&As, channel audits, accountability partners (Nigeria-focused).</td></tr>
+          <tr><td style="font-weight:800;">📱 Mobile + Desktop Access</td><td>All templates & strategy docs optimized for phone + laptop.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="background: #1e2a2f; border-radius: 32px; margin-top: 40px; padding: 28px; color: white; text-align: center;">
+      <span style="font-size: 2rem;">🎁 BONUS</span>
+      <p style="font-size: 1.25rem; font-weight: 600; margin-top: 8px;">Profit Stack Guide: how to add affiliate offers, digital products, and memberships to each video.</p>
+      <p style="margin-top: 12px;">+ LIVE monthly QA with automation experts (Nigerian timezone friendly)</p>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials / Social Proof with Nigerian Names -->
+<section class="section">
+  <div class="container">
+    <div style="text-align: center;">
+      <span class="badge">💬 REAL RESULTS FROM NIGERIAN CREATORS</span>
+      <h2>Join 1,200+ Storytellers Who Are Already Scaling</h2>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 28px; margin-top: 40px;">
+      <div class="testimonial">
+        <p style="font-size: 2rem;">⭐⭐⭐⭐⭐</p>
+        <p>“I was stuck at 200 subscribers. After using your script templates, one video got <strong>480k views</strong>. No face, no stress. Best ₦50k I ever spent.”</p>
+        <p style="margin-top: 16px; font-weight: 700;">— Adaeze Okonkwo, True Crime channel</p>
+      </div>
+      <div class="testimonial">
+        <p style="font-size: 2rem;">⭐⭐⭐⭐⭐</p>
+        <p>“The daily demonetization tips saved my channel twice. I would have lost over $7k in revenue. The community support from fellow Nigerians is unmatched.”</p>
+        <p style="margin-top: 16px; font-weight: 700;">— Chijioke Nwosu, History explained channel</p>
+      </div>
+      <div class="testimonial">
+        <p style="font-size: 2rem;">⭐⭐⭐⭐⭐</p>
+        <p>“Best part? I run everything from my phone during my commute to Lagos. The WhatsApp group helped me fix my audio in 10 minutes. Huge profit margins!”</p>
+        <p style="margin-top: 16px; font-weight: 700;">— Temilade Adeyemi, African Folklore storytelling</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Demonetization fear / Unique Angle -->
+<section class="section" style="background: #11151f; color: #f0ede8;">
+  <div class="container" style="text-align: center;">
+    <div class="badge" style="background: #f5b042; color:#1a1e2b;">⚠️ YOUTUBE WARNING</div>
+    <h2 style="color: #ffdeae; margin-top: 16px;">YouTube Is Targeting Faceless Channels… <span style="color: white;">Unless You Do This</span></h2>
+    <p style="max-width: 800px; margin: 20px auto; font-size: 1.2rem;">Most faceless channels get demonetized because they reuse clips. <strong>We teach the “story-first” method</strong> – original narration + AI visuals + unique scripts = <span style="color:#f5b042;">green dollar signs.</span></p>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin: 36px 0;">
+      <div style="background: #1f2a2f; padding: 16px 24px; border-radius: 32px;">✅ Daily updates on policy changes</div>
+      <div style="background: #1f2a2f; padding: 16px 24px; border-radius: 32px;">✅ 10 “safe” audio sources</div>
+      <div style="background: #1f2a2f; padding: 16px 24px; border-radius: 32px;">✅ How to transform public domain stories into original hits</div>
+    </div>
+    <p style="font-weight: 800; font-size: 1.2rem;">No demonetization. No strikes. No surprises.</p>
+  </div>
+</section>
+
+<!-- Single Price Section - ₦50,000 (High converting) -->
+<section class="section">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 32px;">
+      <span class="badge">💰 HUGE PROFIT MARGINS – ONE SIMPLE PRICE</span>
+      <h2>Get Everything You Need For A One-Time Investment</h2>
+      <p>Digital product · Instant access · Keep 70-90% profit when you resell or scale</p>
+    </div>
+
+    <!-- Single price card -->
+    <div class="price-card">
+      <div style="background: #f5b04220; border-radius: 40px; padding: 6px 16px; display: inline-block; font-weight: bold; margin-bottom: 20px;">⚡ COMPLETE FACELESS SYSTEM</div>
+      <h3 style="font-size: 1.9rem;">Faceless YouTube Automation<br> (Storytelling Edition)</h3>
+      <div class="price">
+        ₦50,000 <small>only</small>
+      </div>
+      <p style="margin-bottom: 24px; font-size: 1rem;">One-time payment · Lifetime access · No hidden fees</p>
+      <ul style="list-style: none; margin-bottom: 32px; text-align: left; max-width: 320px; margin-left: auto; margin-right: auto;">
+        <li style="margin-bottom: 14px;">✅ 📜 50+ Script Templates (Storytelling Niche)</li>
+        <li style="margin-bottom: 14px;">✅ 📈 Channel Growth Strategies (100k+ views blueprint)</li>
+        <li style="margin-bottom: 14px;">✅ 🛡️ Daily Demonetization Tips & Policy Alerts</li>
+        <li style="margin-bottom: 14px;">✅ 👥 Vibrant Community (WhatsApp + Discord, Nigerian creators)</li>
+        <li style="margin-bottom: 14px;">✅ 📱 Mobile + Desktop Access (works on phone & laptop)</li>
+        <li style="margin-bottom: 14px;">✅ 🎁 BONUS: Profit Stack Guide + Monthly Live Q&A</li>
+      </ul>
+      <a href="#" class="btn-primary" style="width: 80%; margin: 0 auto; display: inline-block;">👉 Get Instant Access – ₦50,000 👈</a>
+      <p style="margin-top: 24px; font-size: 0.85rem;">🔒 Secure checkout · 30-day money-back guarantee · Instant download</p>
+    </div>
+
+    <div style="text-align: center; margin-top: 48px;">
+      <div class="countdown">⏳ Price locked at ₦50,000 – Limited slots open</div>
+      <a href="#" class="btn-primary" style="margin-top: 20px;">🚀 Yes, I Want Faceless Passive Income →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="section" style="background: #fefaf2;">
+  <div class="container">
+    <h2 style="text-align: center;">Frequently Asked Questions</h2>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 32px;">
+      <div><strong>❓ Do I need experience?</strong><br>No. Templates are plug-and-play. Perfect for beginners, even if you’ve never edited a video.</div>
+      <div><strong>❓ Can I use my phone?</strong><br>Yes. All templates work in Google Docs or Notion mobile. You can run everything from your smartphone.</div>
+      <div><strong>❓ Will YouTube demonetize me?</strong><br>We update you daily on policy changes. Follow our “story-first” method = safe and monetizable.</div>
+      <div><strong>❓ Is this for the storytelling niche only?</strong><br>Yes – true crime, history, love letters, creepy pastas, motivational stories, African folklore. The highest CPM niches.</div>
+      <div><strong>❓ Refund policy?</strong><br>30-day money-back guarantee if you use our system and get zero growth. Just show you implemented it.</div>
+      <div><strong>❓ How huge are profit margins?</strong><br>70-90% margins. Digital product, no shipping, no overhead. You can even resell or rebrand.</div>
+      <div><strong>❓ Can I pay in Naira?</strong><br>Yes. ₦50,000 only. Instant access after payment via bank transfer, card, or USSD.</div>
+      <div><strong>❓ Is there community support in Nigerian timezone?</strong><br>Absolutely. Active WhatsApp group with creators from Lagos, Abuja, Port Harcourt – 24/6 support.</div>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA Bar with Naira price -->
+<section style="background: #f5b042; padding: 32px 0; text-align: center;">
+  <div class="container">
+    <h3 style="font-size: 1.8rem; margin-bottom: 12px;">Start Your Faceless Storytelling Empire Today</h3>
+    <p style="font-size: 1.2rem; margin-bottom: 24px;"><strong>₦50,000</strong> one-time investment. Lifetime access. Massive profit potential.</p>
+    <a href="#" class="btn-secondary" style="background: #1e2a2f; color: white; font-size: 1.3rem; padding: 14px 38px;">Get Instant Access – ₦50,000 Only</a>
+    <p style="margin-top: 20px;">✅ Phone + laptop friendly ✅ Daily demonetization tips ✅ Community support</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <p><strong>Faceless YouTube Automation – Storytelling Edition (Nigeria)</strong></p>
+    <p>Secure checkout · Instant download · Join 1,200+ Nigerian creators today</p>
+    <div style="margin-top: 20px; display: flex; justify-content: center; gap: 32px; flex-wrap: wrap;">
+      <a href="#" style="color:#bfc9e6; text-decoration: none;">Privacy Policy</a>
+      <a href="#" style="color:#bfc9e6; text-decoration: none;">Terms of Service</a>
+      <a href="#" style="color:#bfc9e6; text-decoration: none;">Contact Support</a>
+    </div>
+    <p style="margin-top: 28px;">© 2026 Faceless Storytellers — Empowering creators without a face.</p>
+  </div>
+</footer>
+
+</body>
+</html>
